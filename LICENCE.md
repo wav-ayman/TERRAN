@@ -1,6 +1,6 @@
 # Copyright & Usage Rights
 
-**Copyright© 2026 Ayman. All rights reserved.**
+**Copyright © 2026 Ayman. All rights reserved.**
 
 TERRAN and its associated original documentation, designs, diagrams, software descriptions, and project materials are protected by copyright.
 
