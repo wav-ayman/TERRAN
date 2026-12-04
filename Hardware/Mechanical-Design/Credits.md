@@ -11,7 +11,7 @@ The mechanical frame design used in TERRAN is based on a 3D model originally pub
 
 The original mechanical design is attributed to its respective creator, Froy192_244831. TERRAN does not claim original authorship of the underlying design.
 
-Any modifications or adaptations made to the original model will be identified separately.
+No modifications have been made to the original 3D model.
 
 The original work is licensed under CC BY-NC 4.0 International:
 
